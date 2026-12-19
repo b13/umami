@@ -16,3 +16,12 @@ using UserTS:
 ```
 umami.allowedRootPages = rootPageId_1,rootPageId_2
 ```
+
+## Credits
+
+This extension is maintained by [b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=umami), Stuttgart, Germany.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=umami)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.

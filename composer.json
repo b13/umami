@@ -2,6 +2,12 @@
 	"name": "b13/umami",
 	"type": "typo3-cms-extension",
 	"description": "Umami Tracking for your TYPO3 site",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=umami",
+	"support": {
+		"docs": "https://github.com/b13/umami#readme",
+		"source": "https://github.com/b13/umami",
+		"issues": "https://github.com/b13/umami/issues"
+	},
 	"license": ["GPL-2.0-or-later"],
 	"require": {
 		"typo3/cms-backend": "^13 || ^14",
