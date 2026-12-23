@@ -10,6 +10,7 @@
 	},
 	"license": ["GPL-2.0-or-later"],
 	"require": {
+		"typo3/cms-core": "^13 || ^14",
 		"typo3/cms-backend": "^13 || ^14",
 		"php": "^8.0"
 	},
